@@ -1,206 +1,176 @@
-# 🤖 First AI Agent – Gemini Function Calling
+
+# 🎫 TicketPilot – AI-Powered Support Ticket Triage Agent
 
 ## 📌 Project Overview
 
-First AI Agent is a Python-based AI agent developed using Google's Gemini API and Function Calling.
+TicketPilot is an AI-powered customer support triage agent built using Python and Google's Gemini API.
 
-The agent understands user queries about order status, identifies when it needs external information, calls a Python function to retrieve order details, and sends the tool result back to Gemini to generate a final response.
+It automatically analyzes customer support tickets, identifies their categories, determines priority levels, and uses Python tools to retrieve order information and check refund eligibility.
 
-This project demonstrates how AI agents can interact with external Python functions to perform real-world tasks instead of simply generating text.
+The agent generates professional customer replies and flags unresolved tickets for human review.
 
-## 🎯 Project Objectives
+## 🎯 Problem Statement
 
-- Understand the fundamentals of AI agents.
-- Learn how to integrate Google's Gemini API with Python.
-- Implement Function Calling using the Gemini API.
-- Connect AI models with custom Python functions.
-- Retrieve order information based on user queries.
+Customer support teams receive large volumes of tickets every day. Manually analyzing, categorizing, and responding to every ticket can be time-consuming.
 
-## ✨ Key Features
+TicketPilot addresses this problem by automating ticket analysis and tool-based information retrieval using an AI agent.
 
-- **AI-Powered Interaction:** Uses Gemini to understand natural language queries.
-- **Function Calling:** Gemini automatically decides when to call the Python order lookup function.
-- **Order Status Tracking:** Retrieves order details using unique order IDs.
-- **Python Tool Integration:** Executes custom Python functions based on AI-generated tool calls.
-- **Final AI Response:** Sends the retrieved information back to Gemini for a user-friendly response.
-- **Environment Variable Security:** Loads the Gemini API key using a `.env` file.
+## 🚀 Key Features
+
+- Automatic ticket classification.
+- High, Medium, and Low priority detection.
+- Gemini-powered AI agent.
+- Python function calling.
+- Multi-round tool execution.
+- Order status lookup.
+- Refund eligibility verification.
+- Automatic customer reply generation.
+- Exception handling.
+- Human review fallback.
+- Maximum tool-call safety limit.
+- JSON-based result storage.
+- Streamlit analytics dashboard.
+- CSV report export.
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Core programming language |
-| Google Gemini API | AI model integration |
-| Google Gen AI SDK | Communication with Gemini |
-| Function Calling | Connecting AI with Python tools |
-| python-dotenv | Managing environment variables |
+- Python
+- Google Gemini API
+- Google GenAI SDK
+- Streamlit
+- Pandas
+- JSON
+- Python Dotenv
 
-## 🧠 How the AI Agent Works
+## 🔧 Available Agent Tools
 
-The project follows these steps:
+### 1. lookup_order_status()
 
-1. **User Input:** The user asks about an order.
-2. **AI Processing:** Gemini understands the query.
-3. **Function Calling:** Gemini decides whether to call `lookup_order_status()`.
-4. **Tool Execution:** Python executes the function and retrieves the order status.
-5. **Tool Response:** The result is sent back to Gemini.
-6. **Final Response:** Gemini generates a response using the retrieved information.
+Retrieves the current status of a customer's order.
 
-## 🔄 Project Workflow
+### 2. classify_ticket_category()
 
-```text
-        User Query
-             |
-             v
-       Gemini AI Model
-             |
-             v
-      Function Calling
-             |
-             v
-    lookup_order_status()
-             |
-             v
-       Order Database
-             |
-             v
-       Tool Result
-             |
-             v
-       Gemini AI Model
-             |
-             v
-       Final AI Response
-```
+Classifies tickets into:
 
-## 📦 Sample Order Database
+- Billing
+- Shipping
+- Bug
+- Other
 
-The project currently uses a sample Python dictionary as its order database.
+### 3. check_refund_eligibility()
 
-| Order ID | Order Status |
-|---|---|
-| A123 | Shipped |
-| A124 | Processing |
-| A125 | Delivered |
-| A126 | Cancelled |
-| A127 | Out for delivery |
-| A128 | Pending |
+Checks whether an order is eligible for a refund.
 
-If an order ID does not exist, the function returns `not found`.
+## 🧠 Agent Workflow
+
+1. Load customer support tickets.
+2. Analyze ticket subject and description.
+3. Detect ticket priority.
+4. Send ticket information to Gemini.
+5. Gemini selects the required Python tools.
+6. Execute the requested tools.
+7. Return tool results to Gemini.
+8. Generate a professional customer reply.
+9. Flag unresolved tickets for human review.
+10. Save results in JSON format.
 
 ## 📂 Project Structure
 
-```text
-First_AI_Agent/
+TicketPilot/
 │
 ├── main.py
-├── requirements.txt
+├── tools.py
+├── agent_prompt.txt
+├── tickets.json
+├── processed_tickets.json
+├── dashboard.py
+├── test_tool_correction.py
 ├── .env
-├── .gitignore
+├── requirements.txt
 └── README.md
-```
 
-## ⚙️ Installation and Setup
+## ⚙️ Installation
 
-### 1. Clone the Repository
+### Step 1: Clone the repository
 
-```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
-```
 
-### 2. Navigate to the Project Directory
+### Step 2: Navigate to the project
 
-```bash
 cd First_AI_Agent
-```
 
-### 3. Create a Virtual Environment (Recommended)
+### Step 3: Install dependencies
 
-```bash
-python -m venv venv
-```
-
-Activate it on Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-### 4. Install Dependencies
-
-```bash
 pip install -r requirements.txt
-```
 
-### 5. Configure Gemini API Key
+### Step 4: Configure API Key
 
-Create a `.env` file in the project root directory.
+Create a .env file:
 
-Add your Gemini API key:
+GEMINI_API_KEY=your_api_key_here
 
-```env
-GEMINI_API_KEY=your_actual_gemini_api_key
-```
+Never upload your actual API key to GitHub.
 
-Get your API key from [Google AI Studio](https://aistudio.google.com/apikey).
+## ▶️ Running the Agent
 
-**Important:** Never upload your actual API key to GitHub.
+Run:
 
-### 6. Run the Application
-
-```bash
 python main.py
-```
 
-## 📋 Requirements
+The agent processes tickets and saves the results in:
 
-The project uses the following Python libraries:
+processed_tickets.json
 
-```text
-google-genai
-python-dotenv
-```
+## 🧪 Testing
 
-Install them using:
+### Safety Cap Test
 
-```bash
-pip install -r requirements.txt
-```
+python main.py --test-safety-cap
 
-## 💻 Sample Execution
+Verifies that the agent stops after five tool-call rounds and flags unresolved tickets.
 
-**User Input:**
+### Manual Tool Correction Test
 
-```text
-What is the status of my order A123?
-```
+python test_tool_correction.py
 
-**Expected Tool Result:**
+Demonstrates correction of an incorrect tool decision.
 
-```text
-{
-    'order_id': 'A123',
-    'status': 'Shipped'
-}
-```
+## 📊 Running the Dashboard
 
-**Expected Final AI Response:**
+Run:
 
-```text
-Your order A123 has been shipped!
-```
+streamlit run dashboard.py
 
-*Note: The exact wording of Gemini's response may vary.*
+The dashboard displays:
 
-## 🔐 Security
+- Total tickets
+- Priority distribution
+- Ticket categories
+- Human review count
+- Individual ticket details
+- CSV report download
 
-- API credentials are stored in environment variables.
-- The `.env` file should not be committed to GitHub.
-- Add `.env` and `venv/` to `.gitignore`.
-- Avoid printing or sharing API keys.
+## 🔐 Error Handling and Safety
 
-## 🚀 Future Enhancements
+- Handles API and ticket-processing failures.
+- Prevents unlimited tool-calling loops.
+- Uses human review for unresolved tickets.
+- Avoids inventing order information.
+- Checks refund eligibility before making refund claims.
 
-- Integrate a real-time order database.
-- Add support for multiple user queries in a continuous chat loop.
-- Implement conversation
+## 🔮 Future Enhancements
+
+- Automatic ticket assignment.
+- Database integration.
+- Real-time ticket monitoring.
+- Email notification system.
+- Advanced AI-based priority detection.
+- Human support review interface.
+
+## 👩‍💻 Developed By
+
+Amulya Chikati
+
+AI/ML Engineering Student
+
+Project: TicketPilot – AI Support Ticket Triage Agent

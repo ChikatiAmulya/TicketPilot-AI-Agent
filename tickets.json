@@ -1,0 +1,80 @@
+[
+  {
+    "subject": "Refund not received",
+    "body": "My payment was deducted but my refund has not arrived.",
+    "customer_email": "customer1@gmail.com",
+    "order_id": "ORD101"
+  },
+  {
+  "subject": "Payment deducted but order not placed",
+  "body": "Money was deducted from my bank account, but I did not receive an order confirmation.",
+  "customer_email": "test@gmail.com",
+  "order_id": "ORD110"
+  },
+  {
+    "subject": "Order delivery delayed",
+    "body": "My package has not arrived. It is two days late.",
+    "customer_email": "customer2@gmail.com",
+    "order_id": "ORD102"
+  },
+  {
+    "subject": "Website login error",
+    "body": "I cannot log into my account. The website shows an error.",
+    "customer_email": "customer3@gmail.com",
+    "order_id": ""
+  },
+  {
+    "subject": "Duplicate payment",
+    "body": "I was charged twice for the same order.",
+    "customer_email": "customer4@gmail.com",
+    "order_id": "ORD103"
+  },
+  {
+    "subject": "Order tracking problem",
+    "body": "My tracking page is not updating.",
+    "customer_email": "customer5@gmail.com",
+    "order_id": "ORD104"
+  },
+  {
+    "subject": "App crashing",
+    "body": "The mobile application crashes whenever I open it.",
+    "customer_email": "customer6@gmail.com",
+    "order_id": ""
+  },
+  {
+    "subject": "Wrong product received",
+    "body": "I received a different product from what I ordered.",
+    "customer_email": "customer7@gmail.com",
+    "order_id": "ORD105"
+  },
+  {
+    "subject": "Payment deducted and order delayed",
+    "body": "My payment was deducted but my order has not been delivered. I want a refund.",
+    "customer_email": "customer8@gmail.com",
+    "order_id": "ORD106"
+  },
+  {
+    "subject": "Cancel my order",
+    "body": "I want to cancel my order and know whether I can get a refund.",
+    "customer_email": "customer9@gmail.com",
+    "order_id": "ORD107"
+  },
+  {
+    "subject": "Account password issue",
+    "body": "I cannot reset my password because the reset link is not working.",
+    "customer_email": "customer10@gmail.com",
+    "order_id": ""
+  },
+  {
+    "subject": "Damaged product",
+    "body": "My delivered product arrived damaged. Please help me.",
+    "customer_email": "customer11@gmail.com",
+    "order_id": "ORD108"
+  },
+  {
+    "subject": "General enquiry",
+    "body": "I want to know about your product warranty policy.",
+    "customer_email": "customer12@gmail.com",
+    "order_id": ""
+  }
+]
