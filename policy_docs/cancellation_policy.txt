@@ -1,0 +1,13 @@
+# Cancellation Policy
+
+1. Customers can cancel an order before it has been shipped.
+
+2. Orders that have already been shipped cannot be cancelled.
+
+3. If an order is cancelled before shipment, the customer is eligible for a full refund.
+
+4. Cancellation requests must include the order ID.
+
+5. Once a cancellation is approved, the refund will be processed according to the refund policy.
+
+6. Customers must contact customer support if they need assistance with cancellation.

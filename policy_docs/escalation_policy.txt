@@ -1,0 +1,13 @@
+# Escalation Policy
+
+1. Tickets involving suspected fraud or unauthorized payments must be marked as high priority.
+
+2. Account security issues must be escalated to the human support team immediately.
+
+3. Customers reporting duplicate payments should receive high-priority attention.
+
+4. If an AI agent cannot confidently resolve a customer issue, the ticket must be marked for human review.
+
+5. Tickets involving repeated complaints should be escalated to a senior support representative.
+
+6. The AI agent must never promise a refund, compensation, or delivery date without supporting policy information or verified order details.

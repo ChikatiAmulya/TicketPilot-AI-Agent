@@ -1,0 +1,13 @@
+# Return Policy
+
+1. Customers can request a return for damaged or defective products.
+
+2. Customers must report damaged or defective products within 7 calendar days of delivery.
+
+3. Return requests must include the order ID and a description of the issue.
+
+4. Customers may be asked to provide photographs of damaged or defective products.
+
+5. Return requests are reviewed by the customer support team before approval.
+
+6. A refund for a returned product is processed only after the return is approved and the applicable return process is completed.

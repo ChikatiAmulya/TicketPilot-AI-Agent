@@ -1,93 +1,199 @@
 [
     {
-        "category": "Unknown",
+        "category": "billing",
         "priority": "Medium",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category",
+            "lookup_order_status",
+            "check_refund_eligibility",
+            "search_policy_docs"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [
+            {
+                "source": "refund_policy.txt",
+                "chunk_id": 0,
+                "similarity": 0.6819
+            }
+        ],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "billing",
         "priority": "Medium",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category",
+            "lookup_order_status"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Order verification failed.",
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "shipping",
         "priority": "Medium",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category",
+            "lookup_order_status",
+            "search_policy_docs"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "bug",
         "priority": "Medium",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "billing",
         "priority": "High",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category",
+            "check_refund_eligibility",
+            "search_policy_docs"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted.",
+            "High-priority security/payment concern."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "shipping",
         "priority": "Low",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category",
+            "lookup_order_status",
+            "search_policy_docs"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "bug",
         "priority": "Low",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "other",
         "priority": "Low",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category",
+            "search_policy_docs"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "billing",
         "priority": "Medium",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category",
+            "lookup_order_status",
+            "check_refund_eligibility",
+            "search_policy_docs"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "billing",
         "priority": "Medium",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category",
+            "lookup_order_status",
+            "check_refund_eligibility",
+            "search_policy_docs"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "bug",
         "priority": "Low",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
-        "priority": "Low",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "category": "shipping",
+        "priority": "Medium",
+        "tools_called": [
+            "classify_ticket_category",
+            "lookup_order_status",
+            "search_policy_docs"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     },
     {
-        "category": "Unknown",
+        "category": "other",
         "priority": "Low",
-        "tools_called": [],
-        "reply": "We apologize for the inconvenience. Our AI support system is temporarily unavailable. Your ticket has been flagged for human review.",
-        "status": "Needs Human Review"
+        "tools_called": [
+            "classify_ticket_category",
+            "search_policy_docs"
+        ],
+        "reply": "We apologize for the inconvenience. We could not safely complete your request automatically. Your ticket has been flagged for human review.",
+        "policy_sources": [],
+        "status": "Needs Human Review",
+        "review_reasons": [
+            "Gemini daily quota exhausted."
+        ]
     }
 ]
